@@ -31,7 +31,7 @@ from incidentiq.core.models import (
 )
 
 from incidentiq.core.security import (
-    check_input_guardrails,
+    check_input_guardrails,validate_agent_output
 )
 
 from incidentiq.core.routing import (
@@ -1870,6 +1870,24 @@ class LangGraphAgent:
         self.graph = build_langgraph()
 
     def run(
+        self,
+        request: AgentRequest,
+    ) -> AgentResponse:
+        """
+        Execute the LangGraph workflow and enforce
+        shared output security before returning.
+        """
+
+        response = self._run_workflow(
+            request=request,
+        )
+
+        return validate_agent_output(
+            request=request,
+            response=response,
+        )
+
+    def _run_workflow(
         self,
         request: AgentRequest,
     ) -> AgentResponse:
