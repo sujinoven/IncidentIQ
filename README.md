@@ -56,6 +56,29 @@ Launch the application:
 ```bash
 uv run streamlit run src/incidentiq/ui/app.py
 ```
+## Framework Evaluation Results
+
+Final held-out evaluation: 19 eligible cases per framework.
+
+| Metric | LangGraph | CrewAI | Agno |
+|---|---:|---:|---:|
+| MCP Tool Accuracy | 84.21% | 78.95% | 84.21% |
+| Citation F1 | 71.93% | 62.28% | 69.30% |
+| Behavior Compliance | 100% | 94.74% | 100% |
+| Execution Reliability | 100% | 94.74% | 100% |
+| Mean Latency | 2.627s | 7.838s | 15.907s |
+
+**Recommended framework: LangGraph**
+
+LangGraph achieved the strongest observed balance of
+citation quality, execution reliability and response latency.
+
+Results apply to the evaluated prototype workflows and
+do not constitute production security certification.
+
+See the [Comparative Evaluation Report](docs/evaluation_report.md)
+for detailed methodology, results and limitations.
+
 
 ## Disclaimer
 
@@ -66,3 +89,4 @@ IncidentIQ is an educational enterprise AI prototype built using synthetic organ
 
 - [System Architecture](docs/architecture.md)
 - [Technical Project Report](docs/technical_report.md)
+- [Comparative Evaluation Report](docs/evaluation_report.md)
