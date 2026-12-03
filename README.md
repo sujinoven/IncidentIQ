@@ -1,4 +1,4 @@
-# IncidentIQ — Enterprise IT Knowledge & Incident Resolution Copilot (In Progress)
+# IncidentIQ — Enterprise IT Knowledge & Incident Resolution Copilot
 
 IncidentIQ is an enterprise-focused Agentic AI application designed to assist employees and IT support teams with organizational knowledge retrieval, incident investigation, service monitoring, and support ticket management.
 
@@ -60,3 +60,9 @@ uv run streamlit run src/incidentiq/ui/app.py
 ## Disclaimer
 
 IncidentIQ is an educational enterprise AI prototype built using synthetic organizational data and simulated user identities. It is not intended for production deployment without additional security and authentication controls.
+
+
+## Documentation
+
+- [System Architecture](docs/architecture.md)
+- [Technical Project Report](docs/technical_report.md)
