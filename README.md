@@ -23,6 +23,17 @@ IncidentIQ is an enterprise-focused Agentic AI application designed to assist em
 - SQLite
 - Streamlit
 - Pydantic
+## System Architecture
+
+IncidentIQ follows a modular architecture integrating
+three agent frameworks, shared RAG infrastructure,
+MCP operational tools, security controls and
+human-in-the-loop ticket management.
+
+For detailed architecture diagrams, request processing,
+ticket creation workflows and evaluation infrastructure,
+see the [System Architecture](docs/architecture.md).
+
 
 ## Getting Started
 
