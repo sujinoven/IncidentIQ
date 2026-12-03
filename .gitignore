@@ -11,3 +11,43 @@ wheels/
 *.pyc
 # Virtual environments
 .venv
+# Environment and credentials
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Runtime persistence
+.local/
+*.db
+*.sqlite
+*.sqlite3
+
+# Testing and development caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Build artifacts
+build/
+dist/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Streamlit credentials
+.streamlit/secrets.toml
+
+# Logs
+*.log
